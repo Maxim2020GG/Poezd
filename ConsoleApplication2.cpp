@@ -3,14 +3,11 @@
 #include <vector>
 #include <string>
 #include <algorithm>
-
 using namespace std;
-
 // Пути к вашим файлам на диске D:
 const string FILE_CITIES = "D:/cities.txt";
 const string FILE_DISTANCES = "D:/distances";
 const string FILE_PRICES = "D:/prices";
-
 vector<string> readCities(const string& filename);
 vector<int> readDistances(const string& filename);
 vector<int> readPrices(const string& filename);
@@ -18,7 +15,6 @@ void showCities(const vector<string>& cities);
 int getCityIndex(const vector<string>& cities, const string& city);
 void showDistance(const vector<int>& distances, int index);
 void showPrice(const vector<int>& prices, int index);
-
 int main() {
     setlocale(LC_ALL, "Russian");
     vector<string> cities = readCities(FILE_CITIES);
@@ -29,7 +25,6 @@ int main() {
         cerr << "Ошибка: Несовпадение данных в файлах." << endl;
         return 1;
     }
-
     cout << "Список городов, куда можно поехать из Москвы:" << endl;
     showCities(cities);
 
@@ -173,3 +168,4 @@ void showDistance(const vector<int>& distances, int index) {
 void showPrice(const vector<int>& prices, int index) {
     cout << "Стоимость билета в этот город: " << prices[index] << " рублей." << endl;
 }
+
